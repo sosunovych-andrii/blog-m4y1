@@ -1,0 +1,7 @@
+<h1>All posts</h1>
+
+{% for post in posts %}
+    <p>{{ post.title }}</p>
+{% empty %}
+    <p>Posts are not found</p>
+{% endfor %}
